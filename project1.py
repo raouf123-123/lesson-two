@@ -1,0 +1,8 @@
+city =input(" your city ")
+name =input("your name  ")
+email =input("your email ")
+telefonnumber =input(" your telefon number ")
+print(city)
+print(name)
+print(email)
+print(telefonnumber)
